@@ -35,7 +35,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [Frontend Mentor](https://www.frontendmentor.io/profile/Ismaellerakotoson)
-- Live Site URL: [Add your live site URL here]
+- Live Site URL: [Live Demo](https://ismaellerakotoson.github.io/interactive-rating-component/)
 
 ---
 
